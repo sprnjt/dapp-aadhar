@@ -1,0 +1,66 @@
+# --- Dependencies ---
+node_modules/
+
+# --- Anchor / Rust (Solana program) ---
+target/
+**/*.rs.bk
+.anchor/
+test-ledger/
+
+# --- Next.js (e.g. voting-dapp/app) ---
+.next/
+out/
+.vercel/
+**/next-env.d.ts
+
+# --- Python (build_scripts, tooling) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# --- Environment & secrets (never push keys/tokens) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# --- Logs & debug ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / editor (add .vscode/ here if you never want local settings in Git) ---
+.idea/
+.cursor/
+
+# --- Test / coverage ---
+coverage/
+.nyc_output/
+
+# --- TypeScript / tooling ---
+*.tsbuildinfo
+
+# --- Misc build outputs ---
+*.pem
+.yarn/
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/versions
+
+# --- Solana / wallet key material (extra safety if ever placed in-repo) ---
+*-keypair.json
+*.keypair
